@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="light" lang="mr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Mukta:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#ffdcc3",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#ffb77d",
+              "surface-bright": "#f9f9f9",
+              "on-secondary-fixed": "#241a00",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#2f3131",
+              "tertiary": "#5d5f5f",
+              "error": "#ba1a1a",
+              "secondary-container": "#fed65b",
+              "on-surface": "#1a1c1c",
+              "secondary-fixed": "#ffe088",
+              "on-primary-fixed-variant": "#6e3900",
+              "on-tertiary-fixed-variant": "#454747",
+              "surface-container-highest": "#e2e2e2",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#e2e2e2",
+              "inverse-on-surface": "#f0f1f1",
+              "surface-container-high": "#e8e8e8",
+              "on-primary-container": "#623200",
+              "secondary-fixed-dim": "#e9c349",
+              "tertiary-container": "#a9aaaa",
+              "on-primary-fixed": "#2f1500",
+              "surface-dim": "#dadada",
+              "surface-container-low": "#f3f3f4",
+              "on-tertiary-fixed": "#1a1c1c",
+              "outline": "#897362",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#c6c6c7",
+              "on-background": "#1a1c1c",
+              "surface-variant": "#e2e2e2",
+              "on-secondary-container": "#745c00",
+              "surface": "#f9f9f9",
+              "outline-variant": "#ddc1ae",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#564334",
+              "on-secondary": "#ffffff",
+              "secondary": "#735c00",
+              "on-tertiary-container": "#3d3f3f",
+              "on-secondary-fixed-variant": "#574500",
+              "inverse-primary": "#ffb77d",
+              "surface-tint": "#904d00",
+              "surface-container": "#eeeeee",
+              "error-container": "#ffdad6",
+              "primary-container": "#ff8c00",
+              "background": "#f9f9f9",
+              "primary": "#904d00"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans", "Mukta"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #e2e2e2;
+        border-radius: 10px;
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed overflow-hidden h-screen flex flex-col">
+<!-- Top AppBar Navigation -->
+<header class="bg-white dark:bg-stone-950 shadow-sm dark:shadow-none docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-orange-600 tracking-tight dark:text-orange-500 font-['Mukta']">
+                ॐ नमः शिवाय ट्रॅव्हल्स
+            </div>
+<nav class="hidden md:flex items-center gap-8 font-['Mukta'] font-semibold text-lg">
+<a class="text-stone-600 dark:text-stone-400 hover:text-orange-500 transition-colors" href="/stitch/home_page_marathi/code.html">नकाशा</a>
+<a class="text-orange-600 border-b-2 border-orange-600 pb-1" href="/stitch/ai_travel_planner_marathi/code.html">नियोजन</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-orange-500 transition-colors" href="/stitch/admin_dashboard_marathi/code.html">मदत</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 hover:bg-orange-50 dark:hover:bg-orange-900/20 rounded-lg transition-all text-orange-600">account_circle</button>
+</div>
+</div>
+<div class="bg-stone-100 dark:bg-stone-900 h-[1px]"></div>
+</header>
+<main class="flex-1 flex overflow-hidden relative">
+<!-- Side Navigation (History) -->
+<aside class="hidden lg:flex flex-col h-full w-80 bg-white dark:bg-stone-900 border-r-0 shadow-2xl z-[60] fixed inset-y-0 left-0 pt-20">
+<div class="p-6">
+<button class="w-full bg-primary-container text-on-primary-container font-['Mukta'] font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 transition-all shadow-lg shadow-orange-500/20">
+<span class="material-symbols-outlined">add</span>
+                    नवीन प्लॅनर
+                </button>
+</div>
+<div class="px-4 py-2">
+<p class="text-xs font-bold uppercase tracking-widest text-secondary px-4 mb-4">जुने नियोजन</p>
+<div class="space-y-1 custom-scrollbar overflow-y-auto max-h-[calc(100vh-300px)]">
+<div class="bg-orange-50 dark:bg-orange-900/20 text-orange-700 dark:text-orange-300 font-bold border-l-4 border-orange-600 p-4 font-['Mukta'] text-base cursor-pointer">
+                        काशी-अयोध्या यात्रा २०२४
+                    </div>
+<div class="text-stone-600 dark:text-stone-400 p-4 hover:pl-6 transition-all hover:bg-stone-50 dark:hover:bg-stone-800 font-['Mukta'] text-base cursor-pointer">
+                        चारधाम यात्रा प्लॅनर
+                    </div>
+<div class="text-stone-600 dark:text-stone-400 p-4 hover:pl-6 transition-all hover:bg-stone-50 dark:hover:bg-stone-800 font-['Mukta'] text-base cursor-pointer">
+                        कोकण दर्शन पॅकेज
+                    </div>
+<div class="text-stone-600 dark:text-stone-400 p-4 hover:pl-6 transition-all hover:bg-stone-50 dark:hover:bg-stone-800 font-['Mukta'] text-base cursor-pointer">
+                        ज्योतिर्लिंग दर्शन
+                    </div>
+</div>
+</div>
+<div class="mt-auto p-6 border-t border-stone-50 dark:border-stone-800">
+<div class="flex items-center gap-3 p-3 rounded-xl hover:bg-stone-50 transition-colors cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+</div>
+<div>
+<p class="text-sm font-bold font-['Mukta']">व्हॉट्सॲप सपोर्ट</p>
+<p class="text-xs text-secondary font-['Mukta']">२४/७ सेवा उपलब्ध</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Conversational Area -->
+<section class="flex-1 flex flex-col h-full bg-surface ml-0 lg:ml-80 mr-0 xl:mr-96 relative">
+<div class="flex-1 overflow-y-auto p-6 md:p-12 space-y-8 custom-scrollbar pb-32">
+<!-- AI Message -->
+<div class="flex flex-col gap-2 max-w-[85%]">
+<div class="flex items-center gap-2 mb-1">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-white text-xs font-bold">AI</div>
+<span class="text-xs font-bold text-secondary font-['Mukta'] uppercase tracking-tighter">आमचा ईश्वरी मार्गदर्शक</span>
+</div>
+<div class="glass-effect p-6 rounded-t-3xl rounded-br-3xl shadow-[0_20px_40px_rgba(144,77,0,0.06)] border border-white/50">
+<p class="text-lg leading-relaxed font-['Mukta'] text-on-surface">
+                            नमस्कार! तुम्हाला कुठे आणि किती दिवसांसाठी फिरायला जायचे आहे? तुमचे बजेट काय आहे?
+                        </p>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-col gap-2 max-w-[85%] self-end">
+<div class="flex items-center gap-2 mb-1 self-end">
+<span class="text-xs font-bold text-secondary font-['Mukta'] uppercase tracking-tighter">तुम्ही</span>
+<div class="w-8 h-8 rounded-full bg-stone-200 flex items-center justify-center text-stone-600 text-xs font-bold">यज</div>
+</div>
+<div class="bg-primary-container text-on-primary-container p-6 rounded-t-3xl rounded-bl-3xl shadow-lg shadow-orange-500/10">
+<p class="text-lg leading-relaxed font-['Mukta']">
+                            मला ५ दिवसांसाठी काशी आणि अयोध्या यात्रा हवी आहे, बजेट १५,००० आहे
+                        </p>
+</div>
+</div>
+<!-- AI Response Generating -->
+<div class="flex flex-col gap-2 max-w-[85%]">
+<div class="flex items-center gap-2 mb-1">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-white text-xs font-bold">AI</div>
+<span class="text-xs font-bold text-secondary font-['Mukta'] uppercase tracking-tighter">आमचा ईश्वरी मार्गदर्शक</span>
+</div>
+<div class="glass-effect p-6 rounded-t-3xl rounded-br-3xl shadow-[0_20px_40px_rgba(144,77,0,0.06)] border border-white/50">
+<p class="text-lg leading-relaxed font-['Mukta'] text-on-surface italic opacity-80">
+                            उत्तम निवड! तुमच्यासाठी काशी आणि अयोध्या यात्रेचे विशेष नियोजन तयार करत आहे...
+                        </p>
+<div class="flex gap-2 mt-4">
+<div class="w-2 h-2 bg-primary rounded-full animate-bounce"></div>
+<div class="w-2 h-2 bg-primary rounded-full animate-bounce [animation-delay:-0.3s]"></div>
+<div class="w-2 h-2 bg-primary rounded-full animate-bounce [animation-delay:-0.5s]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Bar -->
+<div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-surface via-surface/90 to-transparent">
+<div class="max-w-4xl mx-auto relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-orange-400 to-orange-600 rounded-3xl blur opacity-10 group-hover:opacity-20 transition duration-1000"></div>
+<div class="relative flex items-center bg-white shadow-xl rounded-3xl p-2 pl-6">
+<input id="planner-input" class="flex-1 border-none focus:ring-0 text-lg font-['Mukta'] placeholder:text-stone-400 py-4" placeholder="तुमची आवड सांगा..." type="text"/>
+<div class="flex items-center gap-2 pr-2">
+<button id="planner-send" class="bg-primary-container text-white h-12 w-12 rounded-2xl flex items-center justify-center hover:scale-105 transition-transform active:scale-95 shadow-lg shadow-orange-500/20">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- FAB - Mic -->
+<button class="fixed bottom-24 right-6 lg:right-[calc(384px+24px)] z-50 rounded-full h-16 w-16 flex items-center justify-center bg-orange-500 text-white shadow-[0_10px_25px_rgba(255,140,0,0.4)] animate-bounce duration-[2000ms] hover:scale-110 hover:rotate-3 transition-transform">
+<span class="material-symbols-outlined text-2xl">mic</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+<span class="relative inline-flex rounded-full h-4 w-4 bg-white/50"></span>
+</span>
+</button>
+</section>
+<!-- Right Panel: Itinerary Preview -->
+<aside class="hidden xl:flex flex-col w-96 h-full bg-surface-container-low fixed right-0 top-0 pt-20 border-l border-white/20" id="itinerary-aside">
+<div class="p-6 h-full flex flex-col">
+<div class="mb-8">
+<h2 class="text-2xl font-black text-on-surface font-['Mukta'] tracking-tight mb-2">यात्रा आराखडा</h2>
+<p class="text-sm text-secondary font-['Mukta']">रिअल-टाइम अपडेट्स</p>
+</div>
+<div class="flex-1 overflow-y-auto pr-2 custom-scrollbar space-y-6">
+<!-- Day 1 Card -->
+<div class="bg-white rounded-3xl p-5 shadow-sm space-y-4">
+<div class="flex justify-between items-center">
+<span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold font-['Mukta']">दिवस १</span>
+<span class="text-xs text-stone-400 font-['Mukta'] italic">वाराणसी आगमन</span>
+</div>
+<img class="w-full h-32 object-cover rounded-2xl" data-alt="Evening Ganga Aarti at Varanasi Ghats" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK2G_vcEXR9zw3FGrdmj8KR-Atzg4qHsW18kypsgYZVxSZRxS_KHR19ct8E8Et_9huZB8sLpPpTJFckyQuoTWpIc5n3ESn7bqlYQswGPo175pA33Ui1bKUHPBJZUteZWB7pRgbh5qXqGodDeqX0E1nYAlBLqNhXIDAAPA268WJPhfz92M4A961LR7fEl-slna7OO89J2QPmCSEpLSCk6egq7Vy9z2C-twMy3lmIcs7tkBnYs--kSGRL797dqe9mcHBPArS1wWJmaM"/>
+<h3 class="font-bold font-['Mukta'] text-lg">काशी विश्वनाथ दर्शन</h3>
+<p class="text-sm text-secondary font-['Mukta'] leading-relaxed">सायंकाळी गंगा आरती आणि दशाश्वमेध घाट दर्शन.</p>
+<div class="flex items-center gap-2 pt-2 text-xs font-bold text-orange-600">
+<span class="material-symbols-outlined text-sm">hotel</span>
+                            हॉटेल: गंगा हेरिटेज (बजेट स्टे)
+                        </div>
+</div>
+<!-- Day 2 Card -->
+<div class="bg-white rounded-3xl p-5 shadow-sm space-y-4">
+<div class="flex justify-between items-center">
+<span class="px-3 py-1 bg-stone-100 text-stone-600 rounded-full text-xs font-bold font-['Mukta']">दिवस २</span>
+<span class="text-xs text-stone-400 font-['Mukta'] italic">वाराणसी - अयोध्या</span>
+</div>
+<img class="w-full h-32 object-cover rounded-2xl" data-alt="Grand Temple of Ayodhya Ram Mandir" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcT2jk5OFywS6fATihENjtqGqmY_Wfso-evGvpeiJ8HxFADeEGXJpbPlqHyZtFgwfA1kzVSxFAHkIDpBZrDW9_SBCr5c1pfev-CFmGY3D-eQzLp8c3GueB5gVvXcQAFSodzZ5Rz7sUMJqqkNkvchROwVr6JDOZx3JB4v8N4qFgxaBN_DeNJEkBbu81krZt03H6GBp9brTEIEW02lMms0-mUFp5dxQw6z9rZZJr3QY_g-9G2-m6nRdvI30diQJiQ5afyiELztNdWF8"/>
+<h3 class="font-bold font-['Mukta'] text-lg">राम मंदिर दर्शन</h3>
+<p class="text-sm text-secondary font-['Mukta'] leading-relaxed">सकाळी अयोध्या प्रयाण, दुपारी प्रभू श्री राम जन्मभूमी दर्शन.</p>
+</div>
+<!-- Map/Route Visual -->
+<div class="bg-stone-900 rounded-3xl p-5 text-white relative overflow-hidden h-40">
+<div class="absolute inset-0 opacity-30">
+<img class="w-full h-full object-cover" data-alt="Abstract map route between Varanasi and Ayodhya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXvJCIa9oFL6eDkaBlNsJy0hN_Ozr71WcCmwsAgbuxZUU86xMc5oYx7Ne8eSJVb8lYIk33vV3fXHWGlIgy0Y0wVeR8mokkAD6WKJ5lxzGaXdTZTBx2DoBhokOfCUpUWr8NZGhtMgwvwXvwdAzKbxzo2TRvmZ8Ko6Jgdl14vMCwqXuQsp-d_4NcpE7pbMNqIn__mdTNV2hZh5K0byBXu1caP8fn6133PWJ_-i_rEmjpEmR3kv1ioaXpNKcUaQ1zNQOnf9qMVJ9aNKQ"/>
+</div>
+<div class="relative z-10 flex flex-col justify-between h-full">
+<div class="flex justify-between items-start">
+<p class="text-xs uppercase tracking-tighter opacity-60">एकूण अंतर</p>
+<span class="bg-orange-600 px-2 py-1 rounded text-[10px] font-bold">२२० किमी</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-center">
+<div class="w-3 h-3 bg-orange-500 rounded-full border-2 border-white"></div>
+<div class="w-[1px] h-8 border-l border-dashed border-white/50"></div>
+<div class="w-3 h-3 bg-white rounded-full"></div>
+</div>
+<div class="font-['Mukta'] text-sm space-y-4">
+<p>वाराणसी</p>
+<p>अयोध्या</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-6 border-t border-stone-200">
+<div class="flex justify-between items-center mb-4">
+<span class="font-['Mukta'] text-secondary">अंदाजित खर्च:</span>
+<span class="font-black text-2xl text-primary font-['Mukta']">₹१४,५००/-</span>
+</div>
+<a id="book-link" class="block text-center w-full bg-stone-900 text-white font-['Mukta'] font-bold py-4 rounded-xl hover:bg-black transition-colors">
+                        बुकिंग पूर्ण करा
+                    </a>
+</div>
+</div>
+</aside>
+</main>
+<!-- Mobile Navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-stone-950/90 backdrop-blur-md z-50 rounded-t-3xl border-t border-orange-100 dark:border-stone-800 shadow-[0_-4px_20px_rgba(255,140,0,0.08)]">
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-500 px-5 py-2" href="/stitch/home_page_marathi/code.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">मुख्य</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-500 px-5 py-2" href="/stitch/home_page_marathi/code.html#api-tours-section">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">शोध</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-orange-100 dark:bg-orange-900/40 text-orange-700 dark:text-orange-300 rounded-2xl px-5 py-2 transition-all" href="/stitch/ai_travel_planner_marathi/code.html">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">नियोजन</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-500 px-5 py-2" href="/stitch/admin_dashboard_marathi/code.html">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">प्रोफाईल</span>
+</a>
+</nav>
+<script>
+  const apiBase = 'http://localhost:4000';
+  const input = document.getElementById('planner-input');
+  const btn = document.getElementById('planner-send');
+  const aside = document.getElementById('itinerary-aside');
+  function renderItinerary(list) {
+    const container = document.createElement('div');
+    container.className = 'p-6 h-full flex flex-col';
+    const head = document.createElement('div');
+    head.className = 'mb-8';
+    head.innerHTML = '<h2 class="text-2xl font-black text-on-surface font-[\\'Mukta\\'] tracking-tight mb-2">यात्रा आराखडा</h2><p class="text-sm text-secondary font-[\\'Mukta\\']">रिअल-टाइम अपडेट्स</p>';
+    const body = document.createElement('div');
+    body.className = 'flex-1 overflow-y-auto pr-2 custom-scrollbar space-y-6';
+    list.forEach(d => {
+      const card = document.createElement('div');
+      card.className = 'bg-white rounded-3xl p-5 shadow-sm space-y-2';
+      const row = document.createElement('div');
+      row.className = 'flex justify-between items-center';
+      row.innerHTML = '<span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold font-[\\'Mukta\\']">दिवस ' + d.day + '</span><span class="text-xs text-stone-400 font-[\\'Mukta\\'] italic">' + (d.title || '') + '</span>';
+      const p = document.createElement('p');
+      p.className = 'text-sm text-secondary font-[\\'Mukta\\'] leading-relaxed';
+      p.textContent = d.notes || '';
+      card.appendChild(row);
+      card.appendChild(p);
+      body.appendChild(card);
+    });
+    const wrapper = document.createElement('div');
+    wrapper.appendChild(head);
+    wrapper.appendChild(body);
+    aside.innerHTML = '';
+    aside.appendChild(wrapper);
+  }
+  async function sendQuery() {
+    const q = input.value.trim();
+    if (!q) return;
+    btn.disabled = true;
+    try {
+      const r = await fetch(apiBase + '/api/ai/plan', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ query: q }) });
+      const data = await r.json();
+      if (r.ok) {
+        renderItinerary(data.itinerary || []);
+      } else {
+        alert('त्रुटी: ' + (data.error || 'server'));
+      }
+    } catch (e) {
+      alert('सर्व्हर उपलब्ध नाही. कृपया बॅकएंड सुरू करा.');
+    } finally {
+      btn.disabled = false;
+    }
+  }
+  btn.addEventListener('click', (e) => { e.preventDefault(); sendQuery(); });
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); sendQuery(); } });
+  // attach booking link to first available tour
+  (async function initBookLink() {
+    try {
+      const a = document.getElementById('book-link');
+      if (!a) return;
+      const r = await fetch(apiBase + '/api/tours');
+      const data = await r.json();
+      const t = (data.items || [])[0];
+      if (t && t.id) {
+        a.href = '/stitch/tour_details_booking_marathi/code.html?tourId=' + encodeURIComponent(t.id);
+      } else {
+        a.href = '/stitch/tour_details_booking_marathi/code.html';
+      }
+    } catch {}
+  })();
+</script>
+</body></html>

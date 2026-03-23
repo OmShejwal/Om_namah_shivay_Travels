@@ -1,0 +1,32 @@
+# Node and build artifacts
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+npm-debug.log*
+yarn-error.log*
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# SQLite databases and local data
+backend/data.sqlite
+**/*.sqlite
+**/*.sqlite-journal
+
+# Coverage / reports
+coverage/
+*.lcov
+
+# Misc
+*.log

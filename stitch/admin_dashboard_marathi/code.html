@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="mr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ॐ नमः शिवाय ट्रॅव्हल्स - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Mukta:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#ffdcc3",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#ffb77d",
+              "surface-bright": "#f9f9f9",
+              "on-secondary-fixed": "#241a00",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#2f3131",
+              "tertiary": "#5d5f5f",
+              "error": "#ba1a1a",
+              "secondary-container": "#fed65b",
+              "on-surface": "#1a1c1c",
+              "secondary-fixed": "#ffe088",
+              "on-primary-fixed-variant": "#6e3900",
+              "on-tertiary-fixed-variant": "#454747",
+              "surface-container-highest": "#e2e2e2",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#e2e2e2",
+              "inverse-on-surface": "#f0f1f1",
+              "surface-container-high": "#e8e8e8",
+              "on-primary-container": "#623200",
+              "secondary-fixed-dim": "#e9c349",
+              "tertiary-container": "#a9aaaa",
+              "on-primary-fixed": "#2f1500",
+              "surface-dim": "#dadada",
+              "surface-container-low": "#f3f3f4",
+              "on-tertiary-fixed": "#1a1c1c",
+              "outline": "#897362",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#c6c6c7",
+              "on-background": "#1a1c1c",
+              "surface-variant": "#e2e2e2",
+              "on-secondary-container": "#745c00",
+              "surface": "#f9f9f9",
+              "outline-variant": "#ddc1ae",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#564334",
+              "on-secondary": "#ffffff",
+              "secondary": "#735c00",
+              "on-tertiary-container": "#3d3f3f",
+              "on-secondary-fixed-variant": "#574500",
+              "inverse-primary": "#ffb77d",
+              "surface-tint": "#904d00",
+              "surface-container": "#eeeeee",
+              "error-container": "#ffdad6",
+              "primary-container": "#ff8c00",
+              "background": "#f9f9f9",
+              "primary": "#904d00"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans", "Mukta"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Mukta', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white dark:bg-stone-950 shadow-sm border-b border-surface-container-low">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="text-2xl font-black text-orange-600 tracking-tight dark:text-orange-500 font-headline">ॐ नमः शिवाय ट्रॅव्हल्स</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center gap-6 font-['Mukta'] font-semibold text-lg">
+<a class="text-orange-600 border-b-2 border-orange-600 pb-1" href="#">नकाशा</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-orange-500 transition-colors" href="#">नियोजन</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-orange-500 transition-colors" href="#">मदत</a>
+</div>
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined p-2 text-stone-600 hover:bg-orange-50 rounded-lg transition-all">search</button>
+<button class="material-symbols-outlined p-2 text-stone-600 hover:bg-orange-50 rounded-lg transition-all">notifications</button>
+<div class="h-8 w-8 rounded-full bg-primary-fixed flex items-center justify-center text-orange-800">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Sidebar Navigation -->
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col h-full w-72 bg-white dark:bg-stone-900 shadow-2xl transition-all duration-300 pt-16">
+<div class="p-6">
+<h2 class="font-['Mukta'] text-base font-bold text-orange-600 mb-1">श्रेणी निवडा</h2>
+<p class="text-xs text-stone-500 mb-6">तुमचा आध्यात्मिक प्रवास सुरू करा</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-6 py-4 bg-orange-50 dark:bg-orange-900/20 text-orange-700 dark:text-orange-300 font-bold border-l-4 border-orange-600" href="/stitch/admin_dashboard_marathi/code.html">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-['Mukta'] text-base">डॅशबोर्ड</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-stone-600 dark:text-stone-400 hover:pl-8 transition-all hover:bg-stone-50" href="#bookings">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-['Mukta'] text-base">बुकिंग्स</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-stone-600 dark:text-stone-400 hover:pl-8 transition-all hover:bg-stone-50" href="/stitch/home_page_marathi/code.html#api-tours-section">
+<span class="material-symbols-outlined">package_2</span>
+<span class="font-['Mukta'] text-base">पॅकेजेस</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-stone-600 dark:text-stone-400 hover:pl-8 transition-all hover:bg-stone-50" href="/stitch/admin_dashboard_marathi/code.html">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Mukta'] text-base">ग्राहक</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-4 text-stone-600 dark:text-stone-400 hover:pl-8 transition-all hover:bg-stone-50" href="/stitch/admin_dashboard_marathi/code.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-['Mukta'] text-base">AI ॲनालिटिक्स</span>
+</a>
+</nav>
+<div class="p-6 border-t border-surface-container-low">
+<a class="w-full py-3 bg-orange-500 hover:bg-orange-600 text-white rounded-xl font-bold transition-all shadow-md text-center" href="/stitch/ai_travel_planner_marathi/code.html">
+                नियोजन सुरू करा
+            </a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-72 pt-20 p-8 min-h-screen">
+<!-- Welcome Header -->
+<div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="text-3xl font-black text-on-surface font-headline leading-tight">प्रशासकीय डॅशबोर्ड</h1>
+<p class="text-tertiary font-body">नमस्ते, आजच्या तुमच्या व्यवसायाची स्थिती येथे पहा.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="bg-surface-container-high px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                    आज: २२ ऑक्टोबर, २०२४
+                </span>
+</div>
+</div>
+<!-- Stats Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+<!-- Stat Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border-l-4 border-orange-500 flex items-center justify-between">
+<div>
+<p class="text-sm font-medium text-tertiary mb-1">आजचे बुकिंग</p>
+<h3 class="text-4xl font-black text-on-surface">२४</h3>
+<p class="text-xs text-green-600 mt-2 flex items-center gap-1 font-bold">
+<span class="material-symbols-outlined text-xs">trending_up</span> १२% वाढ
+                    </p>
+</div>
+<div class="h-14 w-14 rounded-2xl bg-orange-100 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined text-3xl">confirmation_number</span>
+</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border-l-4 border-orange-500 flex items-center justify-between">
+<div>
+<p class="text-sm font-medium text-tertiary mb-1">एकूण उत्पन्न</p>
+<h3 class="text-4xl font-black text-on-surface">₹ १.५२L</h3>
+<p class="text-xs text-green-600 mt-2 flex items-center gap-1 font-bold">
+<span class="material-symbols-outlined text-xs">trending_up</span> ८% वाढ
+                    </p>
+</div>
+<div class="h-14 w-14 rounded-2xl bg-orange-100 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined text-3xl">payments</span>
+</div>
+</div>
+<!-- Stat Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border-l-4 border-orange-500 flex items-center justify-between">
+<div>
+<p class="text-sm font-medium text-tertiary mb-1">AI द्वारे विचारलेले प्रश्न</p>
+<h3 class="text-4xl font-black text-on-surface">४८५</h3>
+<p class="text-xs text-orange-500 mt-2 flex items-center gap-1 font-bold">
+<span class="material-symbols-outlined text-xs">bolt</span> ३२ सक्रिय चॅट्स
+                    </p>
+</div>
+<div class="h-14 w-14 rounded-2xl bg-orange-100 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+</div>
+</div>
+<!-- Dashboard Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Monthly Trends Chart (Placeholder Visualization) -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-3xl p-8 shadow-sm">
+<div class="flex justify-between items-center mb-8">
+<h4 class="text-xl font-bold text-on-surface">मासिक बुकिंग ट्रेंड्स</h4>
+<select class="bg-surface-container-low border-none rounded-xl text-sm font-bold text-on-surface-variant focus:ring-orange-500">
+<option>गेले ६ महिने</option>
+<option>गेले वर्ष</option>
+</select>
+</div>
+<div class="h-64 flex items-end justify-between gap-4 px-4">
+<div class="w-full group flex flex-col items-center gap-3">
+<div class="w-full bg-orange-100 group-hover:bg-orange-300 rounded-t-lg transition-all" style="height: 60%"></div>
+<span class="text-xs font-bold text-tertiary uppercase">एप्रिल</span>
+</div>
+<div class="w-full group flex flex-col items-center gap-3">
+<div class="w-full bg-orange-100 group-hover:bg-orange-300 rounded-t-lg transition-all" style="height: 45%"></div>
+<span class="text-xs font-bold text-tertiary uppercase">मे</span>
+</div>
+<div class="w-full group flex flex-col items-center gap-3">
+<div class="w-full bg-orange-100 group-hover:bg-orange-300 rounded-t-lg transition-all" style="height: 80%"></div>
+<span class="text-xs font-bold text-tertiary uppercase">जून</span>
+</div>
+<div class="w-full group flex flex-col items-center gap-3">
+<div class="w-full bg-orange-500 rounded-t-lg transition-all" style="height: 95%"></div>
+<span class="text-xs font-bold text-orange-600 uppercase">जुलै</span>
+</div>
+<div class="w-full group flex flex-col items-center gap-3">
+<div class="w-full bg-orange-100 group-hover:bg-orange-300 rounded-t-lg transition-all" style="height: 70%"></div>
+<span class="text-xs font-bold text-tertiary uppercase">ऑगस्ट</span>
+</div>
+<div class="w-full group flex flex-col items-center gap-3">
+<div class="w-full bg-orange-100 group-hover:bg-orange-300 rounded-t-lg transition-all" style="height: 85%"></div>
+<span class="text-xs font-bold text-tertiary uppercase">सप्टेंबर</span>
+</div>
+</div>
+</div>
+<!-- Quick Actions / AI Insight -->
+<div class="bg-primary-container/10 border border-orange-100 rounded-3xl p-8 backdrop-blur-sm">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-orange-600">tips_and_updates</span>
+<h4 class="text-xl font-bold text-orange-900 leading-none">AI अंतर्दृष्टी</h4>
+</div>
+<p class="text-orange-800 text-sm mb-6 leading-relaxed">
+                    तुमच्या "काशी विश्वनाथ" पॅकेजला या आठवड्यात २५% जास्त पसंती मिळत आहे. काही नवीन ऑफर्स जोडून विक्री वाढवता येईल.
+                </p>
+<div class="space-y-4">
+<button class="w-full p-4 bg-white/60 hover:bg-white rounded-2xl text-left flex justify-between items-center transition-all">
+<span class="font-bold text-orange-900">ऑफर तयार करा</span>
+<span class="material-symbols-outlined text-orange-500">chevron_right</span>
+</button>
+<button class="w-full p-4 bg-white/60 hover:bg-white rounded-2xl text-left flex justify-between items-center transition-all">
+<span class="font-bold text-orange-900">ग्राहक यादी पहा</span>
+<span class="material-symbols-outlined text-orange-500">chevron_right</span>
+</button>
+</div>
+<div class="mt-8">
+<div class="bg-orange-500/10 p-4 rounded-2xl flex items-center gap-4">
+<div class="h-10 w-10 rounded-full bg-orange-500 flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined">mic</span>
+</div>
+<span class="text-sm font-bold text-orange-900">कमांड बोलून कार्य पूर्ण करा...</span>
+</div>
+</div>
+</div>
+<!-- Recent Bookings Table -->
+<div id="bookings" class="lg:col-span-3 bg-surface-container-lowest rounded-3xl shadow-sm overflow-hidden">
+<div class="p-8 flex justify-between items-center">
+<h4 class="text-xl font-bold text-on-surface">अलीकडील बुकिंग्स</h4>
+<a class="text-orange-600 font-bold hover:underline" href="#bookings">सर्व पहा</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container-low text-tertiary uppercase text-xs font-bold tracking-wider">
+<tr>
+<th class="px-8 py-4">ग्राहक</th>
+<th class="px-8 py-4">पॅकेज</th>
+<th class="px-8 py-4">तारीख</th>
+<th class="px-8 py-4">रक्कम</th>
+<th class="px-8 py-4">स्थिती</th>
+<th class="px-8 py-4"></th>
+</tr>
+</thead>
+<tbody id="booking-body" class="divide-y divide-surface-container-low"></tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button - Voice Control -->
+<div class="fixed bottom-10 right-10 z-50">
+<div class="relative group">
+<div class="absolute inset-0 bg-orange-500 rounded-full animate-ping opacity-20 group-hover:opacity-0 transition-opacity"></div>
+<button class="relative bg-orange-500 text-white rounded-full h-16 w-16 flex items-center justify-center shadow-lg hover:scale-110 hover:rotate-3 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">mic</span>
+<span class="absolute -top-10 right-0 bg-orange-900 text-white text-xs py-1 px-3 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-bold">"बोला... काय मदत हवी आहे?"</span>
+</button>
+</div>
+</div>
+<!-- Mobile Bottom Navigation Shell -->
+<div class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-md z-50 rounded-t-3xl border-t border-orange-100 shadow-[0_-4px_20px_rgba(255,140,0,0.08)]">
+<a class="flex flex-col items-center justify-center bg-orange-100 text-orange-700 rounded-2xl px-5 py-2 transition-all" href="/stitch/home_page_marathi/code.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">मुख्य</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-5 py-2" href="/stitch/home_page_marathi/code.html#api-tours-section">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">शोध</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-5 py-2" href="/stitch/ai_travel_planner_marathi/code.html">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">नियोजन</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-5 py-2" href="/stitch/admin_dashboard_marathi/code.html">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Mukta'] text-xs font-medium mt-1">प्रोफाईल</span>
+</a>
+</div>
+<script>
+  const apiBase = 'http://localhost:4000';
+  async function loadBookings() {
+    try {
+      const r = await fetch(apiBase + '/api/bookings');
+      const data = await r.json();
+      const rows = Array.isArray(data.items) ? data.items : [];
+      const tbody = document.getElementById('booking-body');
+      tbody.innerHTML = '';
+      for (const b of rows) {
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-surface-container-lowest transition-all';
+        const initials = (b.user_email || 'U?').slice(0,2).toUpperCase();
+        const dateTxt = b.date || new Date(b.created_at).toISOString().slice(0,10);
+        let amount = '—';
+        if (typeof b.total_amount === 'number') {
+          try { amount = `₹ ${b.total_amount.toLocaleString()}`; }
+          catch { amount = `₹ ${b.total_amount}`; }
+        }
+        tr.innerHTML = `
+          <td class="px-8 py-6">
+            <div class="flex items-center gap-3">
+              <div class="h-10 w-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-orange-600">${initials}</div>
+              <div>
+                <p class="font-bold text-on-surface">${b.user_email || 'ग्राहक'}</p>
+                <p class="text-xs text-tertiary">${b.user_email || ''}</p>
+              </div>
+            </div>
+          </td>
+          <td class="px-8 py-6 font-medium">${b.tour_title || b.tour_id}</td>
+          <td class="px-8 py-6 text-stone-600">${dateTxt}</td>
+          <td class="px-8 py-6 font-bold text-on-surface">${amount}</td>
+          <td class="px-8 py-6">
+            <span class="px-3 py-1 ${b.status==='confirmed'?'bg-green-100 text-green-700':'bg-orange-100 text-orange-700'} text-xs font-bold rounded-full">${b.status || 'pending'}</span>
+          </td>
+          <td class="px-8 py-6 text-right">
+            <button class="material-symbols-outlined text-tertiary hover:text-orange-600">more_vert</button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      }
+    } catch (e) {
+      console.warn('Failed to load bookings', e);
+    }
+  }
+  document.addEventListener('DOMContentLoaded', loadBookings);
+</script>
+</body></html>

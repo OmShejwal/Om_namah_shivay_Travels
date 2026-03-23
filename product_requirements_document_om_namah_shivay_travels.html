@@ -1,0 +1,37 @@
+# Project: ॐ नमः शिवाय ट्रॅव्हल्स (Om Namah Shivay Travels)
+## AI-Powered Marathi Travel Platform
+
+### 1. Overview
+A high-end travel booking platform specifically for Marathi-speaking users, integrating voice search, an AI travel planner, and WhatsApp automation.
+
+### 2. Tech Stack
+- **Frontend**: React.js / Next.js, Tailwind CSS, Framer Motion (for AI animations).
+- **Backend**: Node.js, Express.js.
+- **Database**: MongoDB (for Tours, Bookings, Users, and Chat History).
+- **AI**: OpenAI GPT-4o (configured for Marathi context).
+- **Voice**: Web Speech API for Marathi Speech-to-Text.
+- **WhatsApp**: Twilio or Meta WhatsApp Cloud API.
+
+### 3. Core Features & User Flows
+#### A. AI Travel Planner (Marathi)
+- **Input**: "मला ५ दिवसांसाठी काशी आणि अयोध्या यात्रा हवी आहे, बजेट १५,००० आहे"
+- **Logic**: Backend sends query to OpenAI with a system prompt defining the travel agent persona.
+- **Output**: Structured itinerary in Marathi with a 'Book Now' trigger.
+
+#### B. Marathi Voice Search
+- **Trigger**: Floating Mic button.
+- **Process**: Captures audio -> Web Speech API (lang: 'mr-IN') -> Text query -> MongoDB Filter.
+
+#### C. WhatsApp Integration
+- Pre-filled Marathi messages (e.g., "मला काशी यात्रेबद्दल माहिती हवी आहे").
+- Webhook to handle incoming queries and sync with the user's booking status.
+
+### 4. Database Schema (MongoDB)
+- **Tours**: `title_mr`, `description_mr`, `price`, `duration`, `images`, `itinerary`.
+- **Bookings**: `userId`, `tourId`, `status`, `paymentId`, `date`.
+- **AI_Chats**: `userId`, `messages: [{role, content_mr}]`.
+
+### 5. Design Principles
+- **Orange & White**: Representing spirituality and purity.
+- **Marathi-First**: All labels, placeholders, and AI responses in Marathi.
+- **Accessibility**: High contrast and clear iconography.

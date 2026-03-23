@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="mr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Mukta:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#ffdcc3",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#ffb77d",
+              "surface-bright": "#f9f9f9",
+              "on-secondary-fixed": "#241a00",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#2f3131",
+              "tertiary": "#5d5f5f",
+              "error": "#ba1a1a",
+              "secondary-container": "#fed65b",
+              "on-surface": "#1a1c1c",
+              "secondary-fixed": "#ffe088",
+              "on-primary-fixed-variant": "#6e3900",
+              "on-tertiary-fixed-variant": "#454747",
+              "surface-container-highest": "#e2e2e2",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#e2e2e2",
+              "inverse-on-surface": "#f0f1f1",
+              "surface-container-high": "#e8e8e8",
+              "on-primary-container": "#623200",
+              "secondary-fixed-dim": "#e9c349",
+              "tertiary-container": "#a9aaaa",
+              "on-primary-fixed": "#2f1500",
+              "surface-dim": "#dadada",
+              "surface-container-low": "#f3f3f4",
+              "on-tertiary-fixed": "#1a1c1c",
+              "outline": "#897362",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#c6c6c7",
+              "on-background": "#1a1c1c",
+              "surface-variant": "#e2e2e2",
+              "on-secondary-container": "#745c00",
+              "surface": "#f9f9f9",
+              "outline-variant": "#ddc1ae",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#564334",
+              "on-secondary": "#ffffff",
+              "secondary": "#735c00",
+              "on-tertiary-container": "#3d3f3f",
+              "on-secondary-fixed-variant": "#574500",
+              "inverse-primary": "#ffb77d",
+              "surface-tint": "#904d00",
+              "surface-container": "#eeeeee",
+              "error-container": "#ffdad6",
+              "primary-container": "#ff8c00",
+              "background": "#f9f9f9",
+              "primary": "#904d00"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"],
+              "marathi": ["Mukta"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .marathi-spacing {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="bg-white sticky top-0 z-[100] shadow-sm">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-screen-2xl mx-auto">
+<a class="text-2xl font-black text-orange-600 tracking-tight font-marathi" href="/stitch/home_page_marathi/code.html">ॐ नमः शिवाय ट्रॅव्हल्स</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-marathi font-semibold text-lg text-stone-600 hover:text-orange-500 transition-colors" href="/stitch/home_page_marathi/code.html">नकाशा</a>
+<a class="font-marathi font-semibold text-lg text-orange-600 border-b-2 border-orange-600 pb-1" href="/stitch/ai_travel_planner_marathi/code.html">नियोजन</a>
+<a class="font-marathi font-semibold text-lg text-stone-600 hover:text-orange-500 transition-colors" href="/stitch/admin_dashboard_marathi/code.html#bookings">मदत</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-orange-600 text-3xl cursor-pointer">account_circle</span>
+</div>
+</div>
+</header>
+<main class="max-w-screen-2xl mx-auto mb-20">
+<!-- Hero Section -->
+<section class="relative h-[614px] overflow-hidden">
+<img alt="Kashi Vishwanath Temple" class="w-full h-full object-cover" data-alt="Majestic view of the golden dome of Kashi Vishwanath temple against a blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU25yWI98k-7tbH9TXWbHlbDPAlKtQkIDjnuQ-ktgQvLhh6eCKJO_blFS1M_lv8WJObp3tMJlkrRZvGsk3kr9-cvA5ypcPa589f_lLXLEQQ3iLE2XDA2-xAS6udDn93Hw41xdTvxHS-Hmme60u8ZnZrUqlL3C8IxdhpzsBma0rqk03vlKh_4VZ-iwX9V9Dem_oExXa03UIIpL3r_UTxcaNLEtHPu4wv8wP_vEHV5uAhWJMFavmqDIvyS9q9EN9bzsl-hcy41ot3PQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8 md:p-16">
+<div class="max-w-4xl">
+<span class="bg-primary-container text-on-primary-container px-4 py-1 rounded-full text-sm font-bold font-marathi mb-4 inline-block">आध्यात्मिक यात्रा</span>
+<h1 class="text-white text-5xl md:text-7xl font-black font-marathi mb-4 tracking-tight text-shadow-sm">काशी-अयोध्या यात्रा</h1>
+<p class="text-white/90 text-xl font-marathi max-w-2xl marathi-spacing">पवित्र गंगा आरती आणि प्रभू श्री रामाच्या जन्मभूमीचे दर्शन. एक अविस्मरणीय आध्यात्मिक अनुभव.</p>
+</div>
+</div>
+</section>
+<!-- Main Content Layout -->
+<div class="flex flex-col lg:flex-row gap-12 px-6 py-12">
+<!-- Left Column: Details -->
+<div class="flex-1 space-y-16">
+<!-- Package Features (Bento Style) -->
+<section>
+<h2 class="text-3xl font-black font-marathi mb-8 border-l-8 border-orange-600 pl-4">पॅकेजची वैशिष्ट्ये</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-container-low p-6 rounded-3xl flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-orange-600 text-4xl mb-4" data-icon="hotel">hotel</span>
+<h3 class="font-marathi font-bold text-lg mb-2">लक्झरी निवास</h3>
+<p class="font-marathi text-tertiary text-sm">३-स्टार हॉटेलमध्ये राहण्याची उत्तम सोय.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-orange-600 text-4xl mb-4" data-icon="restaurant">restaurant</span>
+<h3 class="font-marathi font-bold text-lg mb-2">शुद्ध शाकाहारी जेवण</h3>
+<p class="font-marathi text-tertiary text-sm">सकाळचा नाश्ता, दुपारचे आणि रात्रीचे जेवण.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-orange-600 text-4xl mb-4" data-icon="guide">help_guide</span>
+<h3 class="font-marathi font-bold text-lg mb-2">अनुभवी मार्गदर्शक</h3>
+<p class="font-marathi text-tertiary text-sm">प्रत्येक स्थळाची सविस्तर माहिती.</p>
+</div>
+</div>
+</section>
+<!-- Itinerary -->
+<section class="space-y-8">
+<h2 class="text-3xl font-black font-marathi border-l-8 border-orange-600 pl-4">प्रवास कार्यक्रम (५ दिवस)</h2>
+<div class="space-y-4">
+<!-- Day 1 -->
+<div class="bg-white rounded-2xl p-6 border-l-4 border-orange-200 hover:border-orange-500 transition-all shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<span class="bg-orange-100 text-orange-700 font-bold px-3 py-1 rounded-lg font-marathi">दिवस १</span>
+<h3 class="font-marathi font-bold text-xl">वाराणसी आगमन</h3>
+</div>
+<p class="font-marathi text-stone-600 marathi-spacing">वाराणसी विमानतळ किंवा रेल्वे स्टेशनवर स्वागत. हॉटेलमध्ये चेक-इन. संध्याकाळी गंगा आरतीचा दिव्य सोहळा आणि नौका विहार.</p>
+</div>
+<!-- Day 2 -->
+<div class="bg-white rounded-2xl p-6 border-l-4 border-orange-200 hover:border-orange-500 transition-all shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<span class="bg-orange-100 text-orange-700 font-bold px-3 py-1 rounded-lg font-marathi">दिवस २</span>
+<h3 class="font-marathi font-bold text-xl">काशी विश्वनाथ दर्शन</h3>
+</div>
+<p class="font-marathi text-stone-600 marathi-spacing">सकाळी लवकर बाबा विश्वनाथ मंदिर, कालभैरव मंदिर आणि अन्नपूर्णा देवी दर्शन. दुपारी सारनाथ भेटीचा आनंद.</p>
+</div>
+<!-- Day 3 -->
+<div class="bg-white rounded-2xl p-6 border-l-4 border-orange-200 hover:border-orange-500 transition-all shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<span class="bg-orange-100 text-orange-700 font-bold px-3 py-1 rounded-lg font-marathi">दिवस ३</span>
+<h3 class="font-marathi font-bold text-xl">वाराणसी ते अयोध्या प्रवास</h3>
+</div>
+<p class="font-marathi text-stone-600 marathi-spacing">सकाळी अयोध्येकडे प्रयाण. वाटेत विंध्याचल दर्शन. संध्याकाळी अयोध्येत सरयू आरतीचा लाभ.</p>
+</div>
+<!-- Day 4 -->
+<div class="bg-white rounded-2xl p-6 border-l-4 border-orange-200 hover:border-orange-500 transition-all shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<span class="bg-orange-100 text-orange-700 font-bold px-3 py-1 rounded-lg font-marathi">दिवस ४</span>
+<h3 class="font-marathi font-bold text-xl">श्री राम जन्मभूमी दर्शन</h3>
+</div>
+<p class="font-marathi text-stone-600 marathi-spacing">राम लल्लाचे भव्य दर्शन, हनुमान गढी, कनक भवन आणि दशरथ महल भेट. सायंकाळी दीपोत्सव अनुभव.</p>
+</div>
+<!-- Day 5 -->
+<div class="bg-white rounded-2xl p-6 border-l-4 border-orange-200 hover:border-orange-500 transition-all shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<span class="bg-orange-100 text-orange-700 font-bold px-3 py-1 rounded-lg font-marathi">दिवस ५</span>
+<h3 class="font-marathi font-bold text-xl">परतीचा प्रवास</h3>
+</div>
+<p class="font-marathi text-stone-600 marathi-spacing">सकाळी शेवटचा अल्पोपाहार आणि विमानतळ किंवा रेल्वे स्टेशनच्या दिशेने प्रस्थान.</p>
+</div>
+</div>
+</section>
+<!-- Inclusions/Exclusions -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-orange-50/50 p-8 rounded-3xl">
+<h3 class="font-marathi font-bold text-xl mb-6 flex items-center gap-2 text-green-700">
+<span class="material-symbols-outlined">check_circle</span> समाविष्ट गोष्टी
+                        </h3>
+<ul class="space-y-4 font-marathi text-stone-700">
+<li class="flex items-start gap-3"><span>•</span> ३-स्टार हॉटेलमध्ये दुहेरी निवास.</li>
+<li class="flex items-start gap-3"><span>•</span> सर्व वेळचे शुद्ध शाकाहारी जेवण.</li>
+<li class="flex items-start gap-3"><span>•</span> एअर-कंडिशन्ड वाहनाने प्रवास.</li>
+<li class="flex items-start gap-3"><span>•</span> गंगा आरतीसाठी नौका विहार.</li>
+</ul>
+</div>
+<div class="bg-stone-50 p-8 rounded-3xl">
+<h3 class="font-marathi font-bold text-xl mb-6 flex items-center gap-2 text-red-700">
+<span class="material-symbols-outlined">cancel</span> असमाविष्ट गोष्टी
+                        </h3>
+<ul class="space-y-4 font-marathi text-stone-700">
+<li class="flex items-start gap-3"><span>•</span> वैयक्तिक खर्च (टिप्स, लॉड्री, फोन).</li>
+<li class="flex items-start gap-3"><span>•</span> विमान किंवा रेल्वे तिकीट.</li>
+<li class="flex items-start gap-3"><span>•</span> कोणत्याही विशेष पूजेचा खर्च.</li>
+<li class="flex items-start gap-3"><span>•</span> प्रवास विमा.</li>
+</ul>
+</div>
+</section>
+</div>
+<!-- Right Sidebar: Booking Form -->
+<aside class="lg:w-96 space-y-6">
+<div class="bg-white p-8 rounded-3xl shadow-[0_20px_40px_rgba(144,77,0,0.06)] sticky top-24 border border-orange-50">
+<div class="mb-8">
+<p class="font-marathi text-stone-500 text-sm mb-1">किंमत प्रति व्यक्ती</p>
+<h3 id="price-per-person" class="text-4xl font-black text-orange-600 font-marathi">₹१४,९९९</h3>
+<p class="text-xs text-stone-400 mt-1">*अटी व शर्ती लागू</p>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="block font-marathi font-bold text-sm text-stone-700">तारीख निवडा</label>
+<input id="booking-date" class="w-full bg-surface-container-high border-none rounded-xl p-4 font-marathi focus:ring-2 focus:ring-orange-500" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="block font-marathi font-bold text-sm text-stone-700">प्रवाशांची संख्या</label>
+<div class="flex items-center bg-surface-container-high rounded-xl overflow-hidden">
+<button id="passengers-dec" class="px-4 py-3 hover:bg-orange-100 transition-colors" type="button">
+<span class="material-symbols-outlined text-stone-600">remove</span>
+</button>
+<input id="passengers-count" class="w-full bg-transparent border-none text-center font-bold text-lg focus:ring-0" type="number" value="2" min="1"/>
+<button id="passengers-inc" class="px-4 py-3 hover:bg-orange-100 transition-colors" type="button">
+<span class="material-symbols-outlined text-stone-600">add</span>
+</button>
+</div>
+</div>
+<div class="pt-4 border-t border-stone-100">
+<div class="flex justify-between items-center mb-6">
+<span class="font-marathi font-bold text-stone-700">एकूण किंमत</span>
+<span id="total-amount" class="font-marathi font-black text-2xl text-orange-600">₹२९,९९८</span>
+</div>
+<div class="space-y-3">
+<button id="book-now" class="w-full bg-orange-600 hover:bg-orange-700 text-white font-marathi font-bold py-4 rounded-2xl transition-all scale-100 active:scale-95 shadow-lg shadow-orange-200 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">payments</span> Razorpay ने पैसे भरा
+                                </button>
+<a class="w-full bg-green-500 hover:bg-green-600 text-white font-marathi font-bold py-4 rounded-2xl transition-all scale-100 active:scale-95 flex items-center justify-center gap-2" href="/stitch/admin_dashboard_marathi/code.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span> WhatsApp वर विचारा
+                                </a>
+</div>
+</div>
+</form>
+<p class="text-center mt-6 text-stone-400 font-marathi text-sm">सुरक्षित पेमेंट गेटवे द्वारे व्यवहार</p>
+</div>
+<!-- Trusted Badge -->
+<div class="bg-surface-container-low p-4 rounded-2xl flex items-center gap-4">
+<span class="material-symbols-outlined text-orange-500 text-3xl">verified_user</span>
+<div>
+<h4 class="font-marathi font-bold text-sm">१००% सुरक्षित यात्रा</h4>
+<p class="font-marathi text-xs text-stone-500">५०००+ भाविकांचा विश्वास</p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Floating Action Button (Voice Assistance) -->
+<div class="fixed bottom-24 right-6 z-50">
+<button class="bg-orange-500 dark:bg-orange-600 text-white rounded-full h-16 w-16 flex items-center justify-center shadow-[0_10px_25px_rgba(255,140,0,0.4)] hover:scale-110 hover:rotate-3 transition-transform animate-bounce duration-[2000ms]">
+<span class="material-symbols-outlined text-3xl" data-icon="mic">mic</span>
+</button>
+<span class="absolute -top-10 left-1/2 -translate-x-1/2 bg-white px-3 py-1 rounded-lg text-xs font-marathi font-bold shadow-sm whitespace-nowrap">बोला</span>
+</div>
+<!-- Mobile Bottom Navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white/90 backdrop-blur-md border-t border-orange-100 flex justify-around items-center px-4 pb-6 pt-3 z-50 shadow-[0_-4px_20px_rgba(255,140,0,0.08)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-stone-500 px-5 py-2" href="/stitch/home_page_marathi/code.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-marathi text-xs font-medium">मुख्य</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-5 py-2" href="/stitch/home_page_marathi/code.html#api-tours-section">
+<span class="material-symbols-outlined">search</span>
+<span class="font-marathi text-xs font-medium">शोध</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-orange-100 text-orange-700 rounded-2xl px-5 py-2 transition-all" href="/stitch/ai_travel_planner_marathi/code.html">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-marathi text-xs font-medium">नियोजन</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-5 py-2" href="/stitch/admin_dashboard_marathi/code.html">
+<span class="material-symbols-outlined">person</span>
+<span class="font-marathi text-xs font-medium">प्रोफाईल</span>
+</a>
+</nav>
+<script>
+  const apiBase = 'http://localhost:4000';
+  const bookBtn = document.getElementById('book-now');
+  const dateEl = document.getElementById('booking-date');
+  const cntEl = document.getElementById('passengers-count');
+  const incBtn = document.getElementById('passengers-inc');
+  const decBtn = document.getElementById('passengers-dec');
+  const priceEl = document.getElementById('price-per-person');
+  const totalEl = document.getElementById('total-amount');
+  const params = new URLSearchParams(location.search);
+  const tourIdParam = params.get('tourId');
+  async function getTourId() {
+    if (tourIdParam) return tourIdParam;
+    return await findTourId();
+  }
+  async function findTourId() {
+    try {
+      const r = await fetch(apiBase + '/api/tours');
+      const data = await r.json();
+      const t = (data.items || []).find(x => (x.title_mr || '').includes('काशी') && (x.title_mr || '').includes('अयोध्या'));
+      return t ? t.id : null;
+    } catch (e) { return null; }
+  }
+  async function loadTourDetails() {
+    try {
+      const id = await getTourId();
+      if (!id) return;
+      const r = await fetch(apiBase + '/api/tours/' + encodeURIComponent(id));
+      if (!r.ok) return;
+      const t = await r.json();
+      const price = t.price || 0;
+      if (priceEl) priceEl.textContent = `₹${(price).toLocaleString()}`;
+      updateTotal();
+    } catch {}
+  }
+  function updateTotal() {
+    const p = priceEl ? Number(priceEl.textContent.replace(/[₹,]/g,''))||0 : 0;
+    const n = cntEl ? Math.max(1, parseInt(cntEl.value || '1', 10)) : 1;
+    if (totalEl) totalEl.textContent = `₹${(p*n).toLocaleString()}`;
+  }
+  async function createBooking() {
+    const email = prompt('ईमेल भरा:');
+    if (!email) return;
+    const tourId = await getTourId();
+    if (!tourId) { alert('टूर आढळला नाही.'); return; }
+    const date = dateEl && dateEl.value ? dateEl.value : null;
+    const passengers = cntEl ? Math.max(1, parseInt(cntEl.value || '1', 10)) : 1;
+    try {
+      const r = await fetch(apiBase + '/api/bookings', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ user_email: email, tour_id: tourId, date, passengers }) });
+      const data = await r.json();
+      if (r.ok) {
+        alert('बुकिंग नोंदवले गेले. आयडी: ' + data.id);
+      } else {
+        alert('त्रुटी: ' + (data.error || 'server'));
+      }
+    } catch (e) {
+      alert('सर्व्हर उपलब्ध नाही. कृपया बॅकएंड सुरू करा.');
+    }
+  }
+  if (bookBtn) bookBtn.addEventListener('click', (e) => { e.preventDefault(); createBooking(); });
+  function clamp(n) { return Math.max(1, Math.min(99, n)); }
+  if (incBtn) incBtn.addEventListener('click', () => { cntEl.value = clamp((parseInt(cntEl.value || '1', 10) + 1)); updateTotal(); });
+  if (decBtn) decBtn.addEventListener('click', () => { cntEl.value = clamp((parseInt(cntEl.value || '1', 10) - 1)); updateTotal(); });
+  loadTourDetails();
+  </script>
+</body></html>
